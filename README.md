@@ -1,7 +1,7 @@
-# Thermal Aware Processor Floorplanning
+# Thermal Aware Processor Floor Planning
 
 ## Project Overview
-Using Hotspot v7.0 software provided by the link (https://github.com/uvahotspot/HotSpot), this project was built off of the already existing "example 2". 
+This project was built off of Hotspot v7.0 software provided by the link (https://github.com/uvahotspot/HotSpot), with modifications to the already existing "example 2" folder.
 
 
 ## Installation and Setup Instructions
@@ -9,7 +9,7 @@ Using Hotspot v7.0 software provided by the link (https://github.com/uvahotspot/
 1. Clone the Repository
 	```bash
 	git clone https://github.com/ashleyp320/ThermAwareFLP
-	cd repository-name
+	cd ThermAwareFLP
 	```
 2. Install required dependencies - Python3
    	``` bash
