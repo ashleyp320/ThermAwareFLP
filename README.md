@@ -3,6 +3,29 @@
 ## Project Overview
 This project was built off of Hotspot v7.0 software provided by the link (https://github.com/uvahotspot/HotSpot), with modifications to the already existing "example 2" folder.
 
+This project expands HotSpot example 2 by analyzing different floor plan arrangements (.flp files) of the Alpha EV6 inspired processor model to see how a change in floor plan affects peak temperature. 
+
+## Required Dependencies
+This software is recommended to be ran on Linux or WSL environments.
+The following programs are required in your environment to run this software.
+
+1. Compiler and Build Tools:
+	```bash
+	sudo apt install build-essential
+	```
+2. Python3
+	```bash
+	sudo apt install python3
+	```
+3. NumPy and Matplotlib
+	```bash
+	sudo apt install python3-numpy python3-matplotlib
+	```
+4. Perl
+	```bash
+	sudo apt install perl
+	```
+
 
 ## Installation and Setup Instructions
 
@@ -11,11 +34,7 @@ This project was built off of Hotspot v7.0 software provided by the link (https:
 	git clone https://github.com/ashleyp320/ThermAwareFLP
 	cd ThermAwareFLP
 	```
-2. Install required dependencies - Python3
-   	``` bash
-   	sudo apt install python3 python3-pip
-   	```
-3. Build HotSpot
+2. Build HotSpot
 	```bash
 	cd HotSpot && make
 	```
@@ -24,18 +43,22 @@ This project was built off of Hotspot v7.0 software provided by the link (https:
 
 1. Move into your example 2 directory in HotSpot
 	```bash
-	cd HotSpot/examples/example2
+	cd examples/example2
 	```
 2. Run one of the run.sh files to see the heatmap of the particular floorplan
 	```bash
 	bash runA.sh
 	```
-3. The heatmap .png file will be generated in the outputs directory.
+3. Depending on your environment, you might have to make this file executable before you can run the run.sh files. 
+	```bash
+	chmod u+x ../../scripts/grid_thermal_map.pl
+	```
+4. The corresponding heatmap "gcc.png" file of the floor plan will be generated in the example2/outputs directory.
 
 
 ## Repository Contents
 
-This repository contains all the necessary files to run the HotSpot software. HotSpot has built in example files located in the examples/ directory. The examples/example2, files contain the following additional files needed for this project.
+This repository contains all the necessary files to run the HotSpot software. HotSpot has built-in example files located in the examples/ directory. The examples/example2, files contain the following additional files needed for this project.
 
 Floor plan files for each arrangement:
 - A_original.flp
